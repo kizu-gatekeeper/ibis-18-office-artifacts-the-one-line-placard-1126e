@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "Stapler, circa 1998. Believed to hold the office together; in truth, it has jammed every treaty ever signed at this desk."
+LINE = "Stapler, circa 1998. Believed to hold the office together; in truth, it has jammed every treaty ever signed at this desk — including the peace treaty with the printer."
 
 
 def main():
